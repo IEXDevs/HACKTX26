@@ -1,6 +1,7 @@
 {
   "name": "agent-os",
   "private": true,
+  "license": "UNLICENSED",
   "version": "0.1.0",
   "packageManager": "pnpm@12.3.4",
   "engines": {
